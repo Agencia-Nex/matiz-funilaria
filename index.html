@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-cor="azul">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matiz Funilaria e Pintura | A cor exata do seu carro</title>
+<meta name="description" content="Bateu, riscou ou amassou? Marque a peça, mande as fotos pelo WhatsApp e converse com a Matiz sobre funilaria, pintura na cor exata e seguro.">
+<meta name="theme-color" content="#1F4BD8">
+<link rel="canonical" href="https://agencia-nex.github.io/matiz-funilaria/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Matiz Funilaria e Pintura">
+<meta property="og:description" content="Seu carro volta inteiro. E da mesma cor.">
+<meta property="og:url" content="https://agencia-nex.github.io/matiz-funilaria/">
+<meta property="og:image" content="https://agencia-nex.github.io/matiz-funilaria/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F2F2EE'/%3E%3Cg transform='translate(16 28)'%3E%3Crect x='-4.5' y='-25' width='9' height='27' fill='%23C8102E' transform='rotate(-32)'/%3E%3Crect x='-4.5' y='-25' width='9' height='27' fill='%23F08A1D'/%3E%3Crect x='-4.5' y='-25' width='9' height='27' fill='%231F4BD8' transform='rotate(32)'/%3E%3C/g%3E%3C/svg%3E">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Unbounded:wght@500..900&display=swap" rel="stylesheet">
+<style>
+:root{--primer:#F2F2EE;--preto:#121212;--grafite:#3A3F45;--u:min(1vw,1.55svh);--lado:clamp(1rem,2.2vw,3rem);--sai:cubic-bezier(.7,0,.2,1);--ent:cubic-bezier(.2,.8,.2,1);--disp:Unbounded,"Arial Black",sans-serif}
+[data-cor=azul]{--c:#1F4BD8;--on:#F2F2EE;--mix:#000;--lit:#3E67EE}
+[data-cor=laranja]{--c:#F08A1D;--on:#121212;--mix:#fff;--lit:#F08A1D}
+[data-cor=bebe]{--c:#8CC7E8;--on:#121212;--mix:#fff;--lit:#8CC7E8}
+[data-cor=vermelho]{--c:#C8102E;--on:#F2F2EE;--mix:#000;--lit:#E0213F}
+[data-cor=petroleo]{--c:#14545E;--on:#F2F2EE;--mix:#000;--lit:#23808E}
+[data-cor=grafite]{--c:#3A3F45;--on:#F2F2EE;--mix:#000;--lit:#6d757d}
+[data-cor=branco]{--c:#F2F2EE;--on:#121212;--mix:#fff;--lit:#F2F2EE}
+*,*::before,*::after{box-sizing:border-box}
+*{margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.125rem/1.45 "Familjen Grotesk",system-ui,sans-serif;background:var(--primer);color:var(--preto);overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,svg,canvas{display:block;max-width:100%}
+img{height:auto}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+a{color:inherit}
+ul,ol{list-style:none;padding:0}
+h2{font:800 clamp(2rem,4.9vw,5rem)/1.02 var(--disp);letter-spacing:-.045em;text-wrap:balance}
+h3{font-weight:700;line-height:1.1;letter-spacing:-.02em}
+[hidden]{display:none!important}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pula{position:absolute;left:1rem;top:-5rem;z-index:99;background:var(--preto);color:var(--primer);padding:.8rem 1.2rem}
+.pula:focus{top:1rem}
+:focus-visible{outline:3px solid var(--foco,var(--preto));outline-offset:3px;box-shadow:0 0 0 3px var(--foco2,var(--primer))}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.9rem 1.6rem;background:var(--preto);color:var(--primer);font-weight:700;font-size:1.125rem;line-height:1.15;text-decoration:none;position:relative;isolation:isolate;overflow:hidden;text-align:center}
+.bt::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--bh,var(--grafite));transform:translateX(-101%);transition:transform .45s var(--sai)}
+.bt:hover::before,.bt:focus-visible::before{transform:none}
+.bt.claro{background:var(--primer);color:var(--preto);--bh:#fff}
+.lk{font-weight:700;text-underline-offset:.25em;text-decoration:underline;text-decoration-thickness:2px;min-height:44px;display:inline-flex;align-items:center}
+.lk:hover{text-decoration-thickness:4px}
+
+/* selo */
+#concept{display:flex;align-items:center;justify-content:center;background:var(--preto);color:var(--primer);font-size:.8125rem;height:32px;position:relative;z-index:31}
+#concept button{position:absolute;right:0;top:-6px;width:48px;height:44px;font-size:1.25rem;line-height:1}
+#concept button:focus-visible{outline-color:var(--primer);outline-offset:-10px;box-shadow:none}
+
+/* topo */
+.topo{position:sticky;top:0;z-index:30;height:68px;display:flex;align-items:center;justify-content:space-between;gap:2rem;padding:0 var(--lado);background:var(--c);color:var(--on);transition:transform .35s var(--ent);--foco:var(--on);--foco2:var(--c)}
+.topo.some:not(:focus-within){transform:translateY(-101%)}
+.logo{display:flex;align-items:center;gap:.65rem;text-decoration:none;font-weight:700;line-height:1;min-height:44px}
+.logo svg{width:30px;height:30px;overflow:visible}
+.nav{display:flex;align-items:center;gap:clamp(1rem,2.2vw,2.2rem)}
+.nav a{text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.nav a:not(.bt):hover{text-decoration:underline;text-underline-offset:.3em;text-decoration-thickness:2px}
+.nav .bt{padding:.5rem 1.1rem;font-size:1rem}
+.abre{display:none}
+
+/* hero */
+.hero{position:relative;background:var(--c);min-height:calc(100svh - 100px);display:flex;flex-direction:column;overflow:clip}
+.letras{font:900 calc(var(--u)*23)/.75 var(--disp);color:var(--on);white-space:nowrap;padding:calc(var(--u)*1) 0 calc(var(--u)*1.1) calc(var(--u)*1.2);user-select:none}
+.letras span{display:inline-block}
+.palco{display:flex;position:relative;z-index:2;height:calc(var(--u)*18.4)}
+.cenas{position:relative;width:calc(var(--u)*82);flex:none}
+.cena{overflow:visible}
+.cena{position:absolute;inset:0;visibility:hidden}
+.cena.on{visibility:visible}
+.foto{position:absolute;inset:0;overflow:hidden;background:var(--grafite)}
+.foto img{width:100%;max-width:none}
+.teto{position:absolute;left:0;bottom:calc(100% - 1px);width:100%;max-width:none;pointer-events:none}
+.faixas{flex:1;display:flex}
+.faixas button{flex:1;background:var(--c);color:var(--on);position:relative;height:calc(100% + var(--i)*var(--u)*1.5 + 12px);box-shadow:inset 1px 0 0 rgba(242,242,238,.55);transform-origin:50% 0;transition:transform .45s var(--ent);--foco:var(--on)}
+.faixas button span{position:absolute;left:50%;bottom:1rem;writing-mode:vertical-rl;transform:translateX(-50%) rotate(180deg);font-weight:700;font-size:1rem;white-space:nowrap}
+.faixas button:hover{transform:scaleY(1.05)}
+.faixas button::after{content:"";position:absolute;top:1rem;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--on);transform:scale(0);transition:transform .35s var(--ent)}
+.faixas button[aria-pressed=true]::after{transform:none}
+.faixas button:focus-visible{outline-offset:-6px;box-shadow:none;z-index:2}
+.abertura{flex:1;background:var(--primer);padding:clamp(1.1rem,3svh,2.4rem) var(--lado);display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(1.5rem,3vw,3.5rem);align-items:center;padding-right:calc(100vw - var(--u)*82 + 1.5rem)}
+h1{font-size:clamp(2rem,min(4.3vw,7.4svh),5rem);line-height:.98;letter-spacing:-.045em;font-weight:700;text-wrap:balance}
+.abertura p{margin-bottom:1rem;max-width:30ch;line-height:1.35}
+
+/* varredura */
+.varre{position:absolute;inset:0;z-index:9;pointer-events:none;overflow:hidden}
+.varre i{position:absolute;inset:0;background:var(--c);transform:translateX(101%)}
+.varre.fixa{position:fixed;z-index:60;visibility:hidden}
+.varre.fixa i{transform:translateX(-101%)}
+@media (prefers-reduced-motion:no-preference){
+ .js .hero>.varre i{animation:passa .95s var(--sai) both}
+ .js .hero>.varre i:nth-child(4){animation-delay:.1s}.js .hero>.varre i:nth-child(3){animation-delay:.22s}.js .hero>.varre i:nth-child(2){animation-delay:.34s}.js .hero>.varre i:nth-child(1){animation-delay:.46s}
+ .js .cena.on .teto{animation:sobe .7s var(--ent) var(--esp,.95s) both}
+ .js .cena.on .foto img{animation:chega 1.3s var(--ent) var(--esp2,.5s) both}
+ .trocou{--esp:.42s;--esp2:.05s}
+}
+@keyframes passa{from{transform:none}to{transform:translateX(101%)}}
+@keyframes sobe{from{clip-path:inset(100% 0 0 0)}to{clip-path:inset(0)}}
+@keyframes chega{from{transform:translateY(5%)}to{transform:none}}
+
+/* medo */
+.medo{padding:clamp(5rem,9vw,9rem) 0 0}
+.medo h2{padding:0 var(--lado);max-width:17ch;font-size:clamp(2.1rem,6.4vw,6.6rem)}
+.medo ul{margin-top:clamp(2.5rem,5vw,5rem)}
+.medo li{background:var(--bg);color:var(--on);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1rem 3rem;align-items:center;padding:clamp(1.6rem,3vw,3rem) var(--lado);clip-path:inset(0 calc((1 - var(--p,1))*100%) 0 0)}
+.medo li:nth-child(1){--bg:color-mix(in srgb,var(--c) 62%,var(--mix))}
+.medo li:nth-child(2){--bg:color-mix(in srgb,var(--c) 82%,var(--mix))}
+.medo li:nth-child(3){--bg:var(--c)}
+.medo h3{font-size:clamp(1.75rem,3.9vw,4rem);letter-spacing:-.045em;line-height:1}
+.medo li p{max-width:36ch;font-size:1.1875rem}
+
+/* cor */
+.cor{padding-top:clamp(4.5rem,7vw,7rem)}
+.cor .cab{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:1rem 3rem;align-items:end;padding:0 var(--lado) 1.75rem}
+.cor .cab p{max-width:34ch}
+.painel{position:relative;height:clamp(300px,54svh,620px);background:var(--c);overflow:hidden}
+.painel canvas{width:100%;height:100%}
+.amostra{position:absolute;left:0;top:0;touch-action:none;cursor:grab;--foco:#fff;--foco2:#121212}
+.amostra:active{cursor:grabbing}
+.mao{position:absolute;left:50%;top:50%;width:56px;height:56px;margin:-28px;border-radius:50%;background:var(--primer);color:var(--preto);display:grid;place-items:center;transition:opacity .4s,transform .4s var(--ent)}
+.mao svg{width:30px}
+.mexeu .mao,.ganhou .mao{opacity:0;transform:scale(.6)}
+.sumiu{position:absolute;left:var(--lado);bottom:1.2rem;font:900 clamp(3.6rem,13vw,12rem)/.8 var(--disp);letter-spacing:-.05em;color:#F2F2EE;pointer-events:none;clip-path:inset(-10% 100% -10% 0);transition:clip-path .8s var(--sai)}
+.ganhou .sumiu{clip-path:inset(-10% -5% -10% 0)}
+.ctrl{display:grid;grid-template-columns:1fr 1fr 1.15fr;gap:1.2rem clamp(1.5rem,3.5vw,4rem);padding:1.5rem var(--lado) 0;align-items:start}
+.ctrl label{display:block;font-weight:700;font-size:1.25rem}
+.pontas{display:flex;justify-content:space-between;font-size:.9375rem}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;cursor:pointer;display:block;margin:0}
+input[type=range]::-webkit-slider-runnable-track{height:22px;background:var(--trilho,var(--c))}
+input[type=range]::-moz-range-track{height:22px;background:var(--trilho,var(--c))}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:44px;margin-top:-11px;background:var(--primer);border:4px solid var(--preto);border-radius:0}
+input[type=range]::-moz-range-thumb{width:22px;height:36px;background:var(--primer);border:4px solid var(--preto);border-radius:0}
+.fala{min-height:104px;display:flex;flex-direction:column;align-items:flex-start;gap:.5rem}
+.fala p{font-size:clamp(1.25rem,1.7vw,1.6rem);font-weight:600;line-height:1.15;letter-spacing:-.02em;min-height:2.3em;text-wrap:balance}
+.fala .acoes{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;align-items:center}
+
+/* estrago */
+.estrago{background:var(--preto);color:var(--primer);margin-top:clamp(3.5rem,5vw,5rem);padding:clamp(4.5rem,6.5vw,6.5rem) var(--lado) clamp(3.5rem,5vw,5rem);--foco:#F2F2EE;--foco2:#121212}
+.estrago .cab{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.2rem 3rem;align-items:end}
+fieldset{border:0;padding:0;min-width:0}
+legend{padding:0;margin-bottom:.6rem}
+.tipos{display:flex}
+.tipos label{flex:1;position:relative;cursor:pointer}
+.tipos input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.tipos span{display:flex;align-items:center;justify-content:center;gap:.6rem;min-height:60px;font-weight:700;font-size:1.125rem;box-shadow:inset 0 0 0 2px var(--primer);margin-left:-2px}
+.tipos label:first-child span{margin-left:0}
+.tipos svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2}
+.tipos input:checked+span{background:var(--primer);color:var(--preto)}
+.tipos input:focus-visible+span{outline:3px solid var(--primer);outline-offset:4px}
+.carro{--cw:min(27vw,48svh,430px);position:relative;height:var(--cw);margin:clamp(1.5rem,3vw,2.5rem) 0}
+.carro svg{position:absolute;left:50%;top:50%;width:var(--cw);max-width:none;height:calc(var(--cw)*1.86);transform:translate(-50%,-50%) rotate(-90deg);overflow:visible}
+.lado{position:absolute;font-size:1rem;color:#c9cac6}
+.lado.f{left:0;top:50%;transform:translateY(-50%)}.lado.t{right:0;top:50%;transform:translateY(-50%)}
+.chassi{fill:#000}.pneu{fill:#2a2d30}.retro{fill:var(--lit);stroke:#000;stroke-width:2}
+.hit{fill:transparent}
+.lata{fill:var(--lit);transition:fill .3s}
+.luz{fill:none;stroke:#fff;stroke-opacity:.42;stroke-width:3;stroke-linecap:round;pointer-events:none}
+.esc{fill:#000;fill-opacity:.65;pointer-events:none}
+.mac{fill:#000;fill-opacity:.4;pointer-events:none}
+.vidro{fill:url(#gv);pointer-events:none}
+.fixo{pointer-events:none}.limp{fill:none;stroke:#000;stroke-opacity:.55;stroke-width:2}
+.farol{fill:#F7F9FA;stroke:#000;stroke-width:1.5}.lant{fill:#E4122F;stroke:#000;stroke-width:1.5}
+.peca{cursor:pointer}
+.peca:focus,.peca:focus-visible{outline:none;box-shadow:none}
+.peca:hover .lata{fill:color-mix(in srgb,var(--lit) 62%,#fff)}
+.peca:focus-visible .lata{stroke:#fff;stroke-width:8;paint-order:stroke}
+.peca[aria-pressed=true] .lata{fill:var(--primer)}
+.peca[aria-pressed=true]:focus-visible .lata{stroke:var(--lit)}
+.peca[aria-pressed=true] .luz{stroke:#121212;stroke-opacity:.18}
+.peca[aria-pressed=true] :is(.esc,.mac){fill-opacity:.12}
+.marca{pointer-events:none}
+.marca>g{opacity:0;transform:scale(.3);transition:transform .35s var(--ent),opacity .15s;fill:none;stroke:#121212;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.marca>.m-batida{fill:#121212}
+.peca[data-dano=risco] .m-risco,.peca[data-dano=amassado] .m-amassado,.peca[data-dano=batida] .m-batida{opacity:1;transform:none}
+.resumo{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:1.2rem 3rem;align-items:center;border-top:2px solid var(--primer);padding-top:1.5rem}
+.resumo .diz{font-size:clamp(1.35rem,2.3vw,2.2rem);font-weight:600;line-height:1.12;letter-spacing:-.025em;min-height:2.24em;text-wrap:balance}
+.resumo .env{display:flex;align-items:center;gap:1.4rem}
+.resumo .env .bt{flex:none}
+.resumo .env p{font-size:1rem;line-height:1.3}
+
+/* servicos */
+.serv{padding:clamp(4.5rem,8vw,8rem) var(--lado)}
+.serv ul{display:grid;grid-template-columns:repeat(12,1fr);gap:2.6rem 1.2rem;margin-top:clamp(2rem,4vw,4rem)}
+.sv{--h:clamp(200px,21vw,360px)}
+.sv-batida,.sv-pintura{--h:clamp(240px,29vw,520px)}
+.sv-batida{grid-column:span 7}.sv-pintura{grid-column:span 5}.sv-ferrugem{grid-column:span 4}.sv-amassado{grid-column:span 5}.sv-risco{grid-column:span 3}
+.rv{position:relative;overflow:hidden;height:var(--h)}
+.rv img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ent)}
+.sv:hover .rv img{transform:scale(1.04)}
+.js .rv::before,.js .rv::after{content:"";position:absolute;inset:0;background:var(--c);z-index:2;transition:transform .95s var(--sai)}
+.js .rv::after{background:color-mix(in srgb,var(--c) 55%,#fff);z-index:1;transition-delay:.14s}
+.js .rv.in::before,.js .rv.in::after{transform:translateX(101%)}
+.sv h3{font-size:clamp(1.5rem,2.2vw,2.1rem);margin:.9rem 0 .25rem}
+.sv p{max-width:32ch}
+
+/* etapas */
+.etapas{padding-bottom:clamp(3rem,5vw,5rem)}
+.etapas h2{padding:0 var(--lado) clamp(2rem,4vw,3.5rem);max-width:19ch}
+.etapas li{position:sticky;top:calc(var(--n)*88px);min-height:clamp(360px,52svh,520px);padding:1.3rem var(--lado) 2.4rem;background-color:var(--bg);color:var(--fg);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr;overflow:hidden}
+.etapas h3{font:800 clamp(1.6rem,3vw,3rem)/1.05 var(--disp);letter-spacing:-.04em;display:flex;gap:.6em;grid-column:1/-1;position:relative}
+.etapas h3 span{min-width:.8em}
+.etapas p{align-self:end;font-size:clamp(1.35rem,2.1vw,2rem);line-height:1.18;letter-spacing:-.02em;font-weight:500;max-width:25ch;position:relative;grid-row:2}
+.etapas .cam{justify-self:end;font-size:1rem;font-weight:600;letter-spacing:0}
+.e1{--n:0;--bg:#3A3F45;--fg:#F2F2EE;background-image:repeating-linear-gradient(93deg,rgba(255,255,255,.05) 0 1px,transparent 1px 4px,rgba(0,0,0,.09) 4px 5px,transparent 5px 9px)}
+.e2{--n:1;--bg:#D6D7D1;--fg:#121212}
+.e3{--n:2;--bg:var(--c);--fg:var(--on)}
+.e4{--n:3;--bg:#121212;--fg:#F2F2EE}
+.e4::before{content:"";position:absolute;inset:-30% 4% -30% 55%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.2) 18% 46%,transparent 47% 52%,rgba(255,255,255,.12) 53% 60%,transparent 74%);transform:skewX(-24deg)}
+
+/* combinado */
+.comb{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--grafite);color:var(--primer);--foco:#F2F2EE;--foco2:#3A3F45}
+.comb .rv{height:auto;min-height:100%}
+.comb .rv img{position:absolute;inset:0;object-position:70% 50%}
+.comb .tx{padding:clamp(3.5rem,7vw,7.5rem) var(--lado) clamp(3.5rem,7vw,7.5rem) clamp(1rem,5vw,6rem)}
+.comb h2{font-size:clamp(1.9rem,3.5vw,3.7rem)}
+.comb ul{margin:2rem 0 2.2rem}
+.comb li{padding:1rem 0;border-top:1px solid rgba(242,242,238,.4);font-size:clamp(1.15rem,1.5vw,1.4rem);line-height:1.25}
+.comb li:first-child{border:0}
+
+/* duvidas */
+.duv{padding:clamp(4.5rem,8vw,8rem) var(--lado);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:2rem 4rem}
+.duv h2{font-size:clamp(2rem,3.9vw,4.2rem)}
+details{border-bottom:2px solid var(--preto)}
+details:first-child{border-top:2px solid var(--preto)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;min-height:76px;padding:1rem 0;font-weight:700;font-size:clamp(1.25rem,1.9vw,1.75rem);line-height:1.12;letter-spacing:-.025em}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";flex:none;width:18px;height:34px;margin-right:10px;background:var(--c);box-shadow:inset 0 0 0 1px rgba(18,18,18,.35);transition:transform .4s var(--ent)}
+summary:hover::after{transform:rotate(20deg)}
+details[open] summary::after{transform:rotate(90deg)}
+details p{padding:0 3.5rem 1.6rem 0;max-width:64ch}
+
+/* final */
+.final{background:var(--c);color:var(--on);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);min-height:min(100svh,900px);padding:clamp(4rem,7vw,7rem) var(--lado) 0;overflow:clip;transition:background-color .6s,color .3s;--foco:var(--on);--foco2:var(--c)}
+.final .tx{align-self:center;padding-bottom:clamp(3rem,6vw,6rem);position:relative;z-index:2}
+.final h2{font-size:clamp(2.6rem,6.2vw,6.6rem)}
+.final p{margin:1.5rem 0 1.8rem;max-width:31ch;font-size:1.3125rem;line-height:1.3}
+.leque{--a:min(46vw,76svh,680px);--w:calc(var(--a)*.215);--ab:15;position:relative;align-self:end;height:var(--a)}
+.leque button{position:absolute;left:50%;bottom:-6%;width:var(--w);height:92%;margin-left:calc(var(--w)*-.5);background:var(--c);color:var(--preto);border:solid #fff;border-width:0 5px 5px;box-shadow:0 0 0 1px rgba(18,18,18,.28);transform-origin:50% 94%;transform:rotate(calc((var(--i) - 3)*var(--ab)*1deg)) translateY(var(--s,0))}
+.leque button span{position:absolute;inset:0 0 auto;background:#fff;font-weight:700;font-size:clamp(.8125rem,1.15vw,1.0625rem);line-height:1;padding:.9em .2em .8em}
+.leque button:hover{--s:-2.5%}
+.leque button[aria-pressed=true]{--s:-7%}
+.leque button:focus-visible{--foco:#121212;--foco2:#fff;outline-offset:-9px}
+.leque button::after{content:"";position:absolute;left:50%;bottom:4%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:#121212;box-shadow:0 0 0 3px #c9cac6}
+footer{background:var(--preto);color:var(--primer);padding:1.6rem var(--lado);display:flex;justify-content:space-between;gap:.6rem 2rem;flex-wrap:wrap;font-size:1rem}
+.zap{display:none}
+
+@media (max-width:1100px) and (min-width:821px){.nav a:not(.bt){font-size:1rem}.resumo .env{flex-direction:column;align-items:flex-start;gap:.8rem}}
+@media (max-width:820px){
+ body{font-size:1.0625rem}
+ .topo{height:60px;padding-right:.5rem}
+ .abre{display:grid;place-items:center;width:48px;height:48px}
+ .abre i{display:block;width:26px;height:3px;background:currentColor;box-shadow:0 8px 0 currentColor;transform:translateY(-4px);transition:transform .25s}
+ .abre i::after{content:"";position:absolute;inset:0;background:currentColor;opacity:0}
+ .abre[aria-expanded=true] i{box-shadow:none;transform:rotate(45deg);position:relative}
+ .abre[aria-expanded=true] i::after{opacity:1;transform:rotate(90deg)}
+ .nav{position:absolute;top:100%;left:0;right:0;height:calc(100dvh - 60px);background:var(--c);flex-direction:column;align-items:flex-start;gap:0;padding:1.5rem var(--lado);clip-path:inset(0 0 100% 0);visibility:hidden;transition:clip-path .45s var(--sai),visibility 0s .45s}
+ .nav.aberto{clip-path:inset(0);visibility:visible;transition-delay:0s}
+ .nav a:not(.bt){font:800 1.6rem/1.1 var(--disp);letter-spacing:-.04em;min-height:68px;width:100%}
+ .nav .bt{width:100%;margin-top:1.5rem;min-height:56px;font-size:1.125rem}
+ .hero{min-height:calc(100svh - 92px);--m:calc(100vw - 2rem)}
+ .letras{padding:.25rem 1rem 12px;line-height:.75}
+ .letras span{display:block;font-size:calc(var(--m)/2.245);margin-left:-.05em}
+ .letras span+span{font-size:calc(var(--m)/2.0);margin:10px 0 0 -.01em}
+ .palco{display:block;height:auto}
+ .cenas{width:100%;height:auto;overflow:visible}
+ .cena{left:var(--mx,-8vw);right:auto;width:var(--mw,118vw)}
+ .cena.on{position:relative}
+ .cena.on .foto{position:relative}
+ .c-azul{--mw:132vw;--mx:-11vw}.c-laranja{--mw:136vw;--mx:-17vw}.c-bebe{--mw:140vw;--mx:-22vw}.c-vermelho{--mw:142vw;--mx:0vw}.c-petroleo{--mw:132vw;--mx:-15vw}
+ .faixas{height:56px}
+ .faixas button{height:calc(50px + var(--i)*5px)}
+ .faixas button span{display:none}
+ .faixas button::after{top:calc(50% - 7px)}
+ .abertura{display:block;padding:2rem 1rem 1.5rem}
+ h1{font-size:clamp(1.8rem,8.6vw,3.4rem)}
+ .abertura p{margin:.6rem 0 1rem;max-width:36ch}
+ .abertura .bt{width:100%}
+ .medo li{grid-template-columns:1fr;padding-block:1.7rem}
+ .medo li p{font-size:1.0625rem}
+ .cor .cab,.estrago .cab,.resumo{grid-template-columns:minmax(0,1fr)}
+ .painel{height:clamp(240px,36svh,460px)}
+ .ctrl{grid-template-columns:minmax(0,1fr);gap:.5rem;padding-top:1.1rem}
+ .ctrl label{font-size:1.125rem;line-height:1.2}
+ .fala{margin-top:.4rem;min-height:150px}
+ .fala .acoes,.fala .bt{width:100%}
+ .tipos span{font-size:1.0625rem;gap:.4rem}
+ .tipos svg{width:20px}
+ .carro{--cw:min(84vw,38svh,420px);height:calc(var(--cw)*1.86);margin:1.2rem 0}
+ .carro svg{transform:translate(-50%,-50%)}
+ .lado.f{top:0;transform:none}.lado.t{top:auto;right:auto;left:0;bottom:0;transform:none}
+ .resumo .env{flex-direction:column;align-items:stretch;gap:.8rem}
+ .serv ul{display:block}
+ .sv{display:grid;grid-template-columns:42% 1fr;gap:1rem;align-items:center;margin-top:.75rem;--h:118px}
+ .sv-batida{display:block;--h:56vw;margin-bottom:1.5rem}
+ .sv h3{margin-top:0}.sv-batida h3{margin-top:.8rem}
+ .sv p{font-size:1rem;line-height:1.3}
+ .etapas li{min-height:250px;top:calc(var(--n)*62px);display:flex;flex-direction:column;justify-content:space-between;gap:1.5rem;padding:1.1rem 1rem 1.5rem}
+ .etapas p{align-self:start}
+ .etapas .cam{display:none}
+ .comb{grid-template-columns:minmax(0,1fr)}
+ .comb .rv{min-height:62vw}
+ .comb .bt{width:100%}
+ .duv{grid-template-columns:minmax(0,1fr)}
+ details p{padding-right:1rem}
+ .final{grid-template-columns:minmax(0,1fr);min-height:0;padding-top:4.5rem}
+ .final .tx{padding-bottom:1.5rem}
+ .final .bt{width:100%}
+ .leque{--a:min(104vw,560px);--w:calc(var(--a)*.15);--ab:10}
+ .leque button{height:76%;bottom:-4%;border-width:0 3px 3px}
+ .leque button span{font-size:.75rem;padding:.8em .1em .7em;hyphens:manual}
+ .zap{display:grid;place-items:center;position:fixed;right:.9rem;bottom:.9rem;z-index:25;width:54px;height:54px;background:var(--preto);color:var(--primer);box-shadow:0 0 0 2px var(--primer);transition:transform .35s var(--ent),visibility .35s}
+ .js .zap{transform:translateY(90px);visibility:hidden}
+ .js .zap.on{transform:none;visibility:visible}
+ .zap svg{width:28px}
+}
+@media (min-width:600px) and (max-width:820px){.letras span,.letras span+span{display:inline-block;font-size:calc((100vw - 2rem)/4.18);margin:0}.letras{padding-bottom:16px}.cena{--mw:104vw!important;--mx:-2vw!important}.etapas li{min-height:300px}.sv{--h:200px}}
+@media (max-width:599px) and (max-height:780px){.hero{--m:min(100vw - 2rem,41svh)}.abertura{padding:1.3rem 1rem 1rem}.abertura p{margin:.4rem 0 .8rem}h1{font-size:1.75rem}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv::before,.js .rv::after{display:none}}
+</style>
+</head>
+<body>
+<a class="pula" href="#conteudo">Pular para o conteúdo</a>
+<div id="concept" role="note"><span>Projeto conceitual · feito pela Nex</span><button type="button" aria-label="Fechar aviso">×</button></div>
+<header class="topo">
+ <a class="logo" href="#inicio"><svg viewBox="-16 -28 32 32" aria-hidden="true" fill="currentColor"><rect x="-4.5" y="-25" width="9" height="27" opacity=".55" transform="rotate(-34)"/><rect x="-4.5" y="-25" width="9" height="27"/><rect x="-4.5" y="-25" width="9" height="27" opacity=".55" transform="rotate(34)"/></svg><span>Matiz<br>Funilaria e Pintura</span></a>
+ <button class="abre" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><i></i></button>
+ <nav class="nav" id="menu" aria-label="Principal"><a href="#cor">Acertar a cor</a><a href="#estrago">Mostrar o estrago</a><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a class="bt" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="menu">Falar no WhatsApp<span class="sr"> (abre o WhatsApp em nova aba)</span></a></nav>
+</header>
+<main id="conteudo" tabindex="-1" style="outline:0;box-shadow:none">
+<section class="hero" id="inicio" aria-labelledby="t1">
+ <div class="letras" aria-hidden="true"><span>MA</span><span>TIZ</span></div>
+ <div class="palco">
+  <div class="cenas">
+<div class="cena c-azul on" data-cena="azul"><div class="foto"><img src="img/azul-carro.webp" width="1600" height="476" alt="Cupê azul metálico de perfil" fetchpriority="high"></div><img class="teto" src="img/azul-teto.webp" width="1600" height="131" alt="" fetchpriority="high"></div>
+<div class="cena c-laranja" data-cena="laranja" aria-hidden="true"><div class="foto"><img data-src="img/laranja-carro.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="445" alt="Fusca laranja de perfil"></div><img class="teto" data-src="img/laranja-teto.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="164" alt=""></div>
+<div class="cena c-bebe" data-cena="bebe" aria-hidden="true"><div class="foto"><img data-src="img/bebe-carro.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="500" alt="Compacto azul-bebê de perfil"></div><img class="teto" data-src="img/bebe-teto.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="157" alt=""></div>
+<div class="cena c-vermelho" data-cena="vermelho" aria-hidden="true"><div class="foto"><img data-src="img/vermelho-carro.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="560" alt="Frente de um hatch vermelho"></div><img class="teto" data-src="img/vermelho-teto.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="139" alt=""></div>
+<div class="cena c-petroleo" data-cena="petroleo" aria-hidden="true"><div class="foto"><img data-src="img/petroleo-carro.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="500" alt="Hatch azul-petróleo visto de frente e de lado"></div><img class="teto" data-src="img/petroleo-teto.webp" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="1600" height="160" alt=""></div>
+  </div>
+  <div class="faixas" role="group" aria-label="Troque a cor do carro e da página"><button type="button" data-cor="azul" data-troca="azul" aria-label="Azul" aria-pressed="true" style="--i:0"><span>Azul</span></button><button type="button" data-cor="laranja" data-troca="laranja" aria-label="Laranja" aria-pressed="false" style="--i:1"><span>Laranja</span></button><button type="button" data-cor="bebe" data-troca="bebe" aria-label="Azul-bebê" aria-pressed="false" style="--i:2"><span>Azul-bebê</span></button><button type="button" data-cor="vermelho" data-troca="vermelho" aria-label="Vermelho" aria-pressed="false" style="--i:3"><span>Vermelho</span></button><button type="button" data-cor="petroleo" data-troca="petroleo" aria-label="Petróleo" aria-pressed="false" style="--i:4"><span>Petróleo</span></button></div>
+ </div>
+ <div class="abertura">
+  <h1 id="t1">Seu carro volta inteiro. E da mesma cor.</h1>
+  <div><p>Funilaria e pintura para quem bateu, riscou ou amassou. Comece com uma foto.</p><a class="bt" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="hero">Mandar foto do carro<span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+ </div>
+ <div class="varre" aria-hidden="true"><i data-cor="azul"></i><i data-cor="bebe"></i><i data-cor="laranja"></i><i data-cor="vermelho"></i></div>
+</section>
+
+<section class="medo" id="medo" aria-labelledby="t2">
+ <h2 id="t2">A batida passa. A porta de outra cor, não.</h2>
+ <ul>
+  <li><h3>E se a cor ficar diferente?</h3><p>A tinta é testada numa chapa e comparada com o seu carro antes de ir para a peça.</p></li>
+  <li><h3>E se ele perder valor?</h3><p>Vão torto e tom trocado são o que o comprador procura primeiro. A gente procura antes dele.</p></li>
+  <li><h3>E a papelada do seguro?</h3><p>Você manda o número do sinistro. Fotos e orçamento seguem prontos para a vistoria.</p></li>
+ </ul>
+</section>
+
+<section class="cor" id="cor" aria-labelledby="t3">
+ <div class="cab"><h2 id="t3">Aproxime até sumir</h2><p>A amostra na porta está na cor errada. Arraste, acerte o tom e a claridade e faça a emenda desaparecer.</p></div>
+ <div class="painel" id="painel"><canvas aria-hidden="true"></canvas><div class="sumiu" aria-hidden="true">Sumiu.</div>
+  <button type="button" class="amostra" aria-label="Amostra de tinta. Arraste ou use as setas para mover sobre a porta."><span class="mao" aria-hidden="true"><svg viewBox="0 0 30 30" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 3v24M3 15h24M11 7l4-4 4 4M11 23l4 4 4-4M7 11l-4 4 4 4M23 11l4 4-4 4"/></svg></span></button></div>
+ <div class="ctrl">
+  <div><label for="tom">Tom</label><input type="range" id="tom" min="0" max="100" value="90"><div class="pontas" aria-hidden="true"><span id="t-a">mais verde</span><span id="t-b">mais roxo</span></div></div>
+  <div><label for="cla">Claridade</label><input type="range" id="cla" min="0" max="100" value="86"><div class="pontas" aria-hidden="true"><span>mais escura</span><span>mais clara</span></div></div>
+  <div class="fala"><p id="fala" role="status">Clara demais e puxando para o roxo.</p>
+   <div class="acoes"><button type="button" class="lk" id="auto">Acertar por mim</button><a class="bt" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="cor" id="cor-wa" hidden>Quero essa cor no meu carro<span class="sr"> (abre o WhatsApp em nova aba)</span></a><button type="button" class="lk" id="outra" hidden>Tentar outra cor</button></div></div>
+ </div>
+</section>
+
+<section class="estrago" id="estrago" aria-labelledby="t4">
+ <div class="cab"><h2 id="t4">Mostre o estrago</h2>
+  <fieldset><legend>Escolha o dano e toque nas peças.</legend><div class="tipos">
+   <label><input type="radio" name="dano" value="risco" checked><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L14 4M10 21L20 7"/></svg>Risco</span></label>
+   <label><input type="radio" name="dano" value="amassado"><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>Amassado</span></label>
+   <label><input type="radio" name="dano" value="batida"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l3 6 7-2-4 6 4 5h-7l-3 5-3-5H2l4-5-4-6 7 2z"/></svg>Batida</span></label></div></fieldset></div>
+ <div class="carro"><span class="lado f" aria-hidden="true">Frente</span><svg viewBox="0 0 400 744" role="group" aria-label="Carro visto de cima. Escolha as peças danificadas.">
+<defs><linearGradient id="gv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5a646c"/><stop offset=".45" stop-color="#1d2226"/><stop offset=".5" stop-color="#4a545b"/><stop offset=".62" stop-color="#171b1e"/><stop offset="1" stop-color="#0d0f10"/></linearGradient></defs>
+<g aria-hidden="true"><rect class="pneu" x="48" y="146" width="22" height="74" rx="8"/><rect class="pneu" x="330" y="146" width="22" height="74" rx="8"/><rect class="pneu" x="48" y="556" width="22" height="74" rx="8"/><rect class="pneu" x="330" y="556" width="22" height="74" rx="8"/>
+<path class="chassi" d="M69 116C72 70 120 27 200 25C280 27 328 70 331 116C346 200 348 540 329 648C330 692 288 717 200 719C112 717 70 692 71 648C52 540 54 200 69 116Z"/>
+<path class="retro" d="M62 298C44 290 28 296 24 310C28 324 46 324 61 318ZM338 298C356 290 372 296 376 310C372 324 354 324 339 318Z"/></g>
+<g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="para-choque dianteiro" data-peca="pc-d" data-nome="para-choque dianteiro" data-prep="no"><path class="hit" d="M50 0H350V60L307 106C297 84 262 64 200 62C138 64 103 84 93 106L50 60Z"/><path class="lata" d="M69 116C72 70 120 27 200 25C280 27 328 70 331 116L307 106C297 84 262 64 200 62C138 64 103 84 93 106Z"/><path class="esc" d="M150 33C183 28 217 28 250 33L245 43C214 38 186 38 155 43Z"/><g class="marca" transform="translate(200 44) scale(0.85)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="capô" data-peca="capo" data-nome="capô" data-prep="no"><path class="hit" d="M100 112C110 90 148 70 200 68C252 70 290 90 300 112L294 238C270 222 235 216 200 216C165 216 130 222 106 238Z"/><path class="lata" d="M100 112C110 90 148 70 200 68C252 70 290 90 300 112L294 238C270 222 235 216 200 216C165 216 130 222 106 238Z"/><path class="luz" d="M136 92C130 130 130 180 134 218M264 92C270 130 270 180 266 218"/><g class="marca" transform="translate(200 146) scale(1.3)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="para-lama do lado do motorista" data-peca="para-lama-m" data-nome="para-lama do lado do motorista" data-prep="no"><path class="hit" d="M0 108L97 108L101 246L0 264Z"/><path class="lata" d="M68 122C62 160 57 212 57 262L100 244C98 200 96 150 94 112Z"/><path class="luz" d="M74 150C68 190 66 220 66 246"/><g class="marca" transform="translate(78 190) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g transform="translate(400 0) scale(-1 1)"><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="para-lama do lado do passageiro" data-peca="para-lama-p" data-nome="para-lama do lado do passageiro" data-prep="no"><path class="hit" d="M0 108L97 108L101 246L0 264Z"/><path class="lata" d="M68 122C62 160 57 212 57 262L100 244C98 200 96 150 94 112Z"/><path class="luz" d="M74 150C68 190 66 220 66 246"/><g class="marca" transform="translate(78 190) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="porta dianteira do lado do motorista" data-peca="porta-d-m" data-nome="porta dianteira do lado do motorista" data-prep="na"><path class="hit" d="M0 264L101 250L119 324L119 408L0 408Z"/><path class="lata" d="M57 268L101 250L118 324L119 405L54 405C53 352 54 310 57 268Z"/><path class="vidro" d="M102 262L114 325L115 399L90 399C89 350 93 300 102 262Z"/><path class="luz" d="M64 286C61 320 61 360 61 398"/><rect class="mac" x="69" y="374" width="7" height="22" rx="3.5"/><g class="marca" transform="translate(74 338) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g transform="translate(400 0) scale(-1 1)"><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="porta dianteira do lado do passageiro" data-peca="porta-d-p" data-nome="porta dianteira do lado do passageiro" data-prep="na"><path class="hit" d="M0 264L101 250L119 324L119 408L0 408Z"/><path class="lata" d="M57 268L101 250L118 324L119 405L54 405C53 352 54 310 57 268Z"/><path class="vidro" d="M102 262L114 325L115 399L90 399C89 350 93 300 102 262Z"/><path class="luz" d="M64 286C61 320 61 360 61 398"/><rect class="mac" x="69" y="374" width="7" height="22" rx="3.5"/><g class="marca" transform="translate(74 338) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="porta traseira do lado do motorista" data-peca="porta-t-m" data-nome="porta traseira do lado do motorista" data-prep="na"><path class="hit" d="M0 408L119 408L120 497L105 562L0 536Z"/><path class="lata" d="M54 411L119 411L120 497L106 560L57 530C55 490 54 450 54 411Z"/><path class="vidro" d="M90 417L115 417L116 496L105 546C95 506 90 462 90 417Z"/><path class="luz" d="M61 418C61 450 62 490 65 520"/><rect class="mac" x="69" y="488" width="7" height="22" rx="3.5"/><g class="marca" transform="translate(74 458) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g transform="translate(400 0) scale(-1 1)"><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="porta traseira do lado do passageiro" data-peca="porta-t-p" data-nome="porta traseira do lado do passageiro" data-prep="na"><path class="hit" d="M0 408L119 408L120 497L105 562L0 536Z"/><path class="lata" d="M54 411L119 411L120 497L106 560L57 530C55 490 54 450 54 411Z"/><path class="vidro" d="M90 417L115 417L116 496L105 546C95 506 90 462 90 417Z"/><path class="luz" d="M61 418C61 450 62 490 65 520"/><rect class="mac" x="69" y="488" width="7" height="22" rx="3.5"/><g class="marca" transform="translate(74 458) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="lateral traseira do lado do motorista" data-peca="lateral-m" data-nome="lateral traseira do lado do motorista" data-prep="na"><path class="hit" d="M0 536L105 564L101 654L0 660Z"/><path class="lata" d="M57 537L105 567L101 652L71 640C62 606 58 572 57 537Z"/><path class="luz" d="M66 550C67 580 71 610 78 634"/><g class="marca" transform="translate(81 604) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g transform="translate(400 0) scale(-1 1)"><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="lateral traseira do lado do passageiro" data-peca="lateral-p" data-nome="lateral traseira do lado do passageiro" data-prep="na"><path class="hit" d="M0 536L105 564L101 654L0 660Z"/><path class="lata" d="M57 537L105 567L101 652L71 640C62 606 58 572 57 537Z"/><path class="luz" d="M66 550C67 580 71 610 78 634"/><g class="marca" transform="translate(81 604) scale(0.95)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="teto" data-peca="teto" data-nome="teto" data-prep="no"><path class="hit" d="M124 328C150 317 175 314 200 314C225 314 250 317 276 328C281 385 281 440 275 500C250 508 225 510 200 510C175 510 150 508 125 500C119 440 119 385 124 328Z"/><path class="lata" d="M124 328C150 317 175 314 200 314C225 314 250 317 276 328C281 385 281 440 275 500C250 508 225 510 200 510C175 510 150 508 125 500C119 440 119 385 124 328Z"/><path class="luz" d="M140 336C136 390 136 440 141 494M260 336C264 390 264 440 259 494"/><g class="marca" transform="translate(200 412) scale(1.5)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="tampa do porta-malas" data-peca="mala" data-nome="tampa do porta-malas" data-prep="na"><path class="hit" d="M110 584C140 595 260 595 290 584L298 654C268 668 132 668 102 654Z"/><path class="lata" d="M110 584C140 595 260 595 290 584L298 654C268 668 132 668 102 654Z"/><path class="luz" d="M126 602C160 609 240 609 274 602"/><g class="marca" transform="translate(200 632) scale(0.9)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g><g class="peca" role="button" tabindex="0" aria-pressed="false" aria-label="para-choque traseiro" data-peca="pc-t" data-nome="para-choque traseiro" data-prep="no"><path class="hit" d="M50 700L71 648L99 660C130 675 270 675 301 660L329 648L350 700V744H50Z"/><path class="lata" d="M71 648L99 660C130 675 270 675 301 660L329 648C330 692 288 717 200 719C112 717 70 692 71 648Z"/><path class="luz" d="M100 694C130 706 152 709 172 710M300 694C270 706 248 709 228 710"/><g class="marca" transform="translate(200 696) scale(0.85)"><g class="m-risco"><path d="M-15 17L8 -18M-7 19L15 -12M3 20L16 1"/></g><g class="m-amassado"><circle r="17"/><circle r="10"/><circle r="3.5"/></g><g class="m-batida"><path d="M0 -20L5 -7L18 -12L9 0L20 9L6 8L3 20L-4 8L-17 14L-9 1L-20 -7L-6 -7Z"/></g></g></g>
+<g aria-hidden="true" class="fixo"><path fill="url(#gv)" d="M108 246C132 229 166 223 200 223C234 223 268 229 292 246L277 320C250 310 225 307 200 307C175 307 150 310 123 320Z"/><path class="limp" d="M130 236L176 250M214 250L262 233"/><path fill="url(#gv)" d="M127 508C150 515 175 517 200 517C225 517 250 515 273 508L289 576C262 587 138 587 111 576Z"/><path class="limp" d="M124 566C160 574 240 574 276 566M128 554C160 561 240 561 272 554M131 542C162 549 238 549 269 542"/>
+<path class="farol" d="M76 112C82 92 98 76 120 67L126 74C110 82 101 93 97 107L84 117ZM324 112C318 92 302 76 280 67L274 74C290 82 299 93 303 107L316 117Z"/><path class="lant" d="M74 640L100 651L108 666C92 664 78 656 74 640ZM326 640L300 651L292 666C308 664 322 656 326 640Z"/></g></svg><span class="lado t" aria-hidden="true">Traseira</span></div>
+ <div class="resumo"><p class="diz" id="diz" role="status">Nenhuma peça marcada ainda.</p><div class="env"><a class="bt claro" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="estrago" id="estrago-wa">Enviar com fotos<span class="sr"> (abre o WhatsApp em nova aba)</span></a><p>No WhatsApp, anexe três fotos: de longe, de perto e de lado.</p></div></div>
+</section>
+
+<section class="serv" id="servicos" aria-labelledby="t5">
+ <h2 id="t5">Do risco à batida</h2>
+ <ul><li class="sv sv-batida"><div class="rv" data-cor="vermelho"><img src="img/servico-batida.webp" width="1400" height="806" loading="lazy" alt="Farol e para-choque de um carro vermelho"></div><div><h3>Batida</h3><p>Alinhamento, troca ou recuperação da peça e pintura.</p></div></li><li class="sv sv-pintura"><div class="rv" data-cor="azul"><img src="img/servico-pintura.webp" width="1000" height="600" loading="lazy" alt="Porta de um carro azul metálico"></div><div><h3>Pintura de peça</h3><p>Uma porta, um capô ou o carro todo, na cor dele.</p></div></li><li class="sv sv-ferrugem"><div class="rv" data-cor="laranja"><img src="img/servico-ferrugem.webp" width="600" height="460" loading="lazy" alt="Para-lama de um Fusca laranja com ferrugem"></div><div><h3>Ferrugem</h3><p>Corte do ponto podre, chapa nova e proteção.</p></div></li><li class="sv sv-amassado"><div class="rv" data-cor="grafite"><img src="img/servico-amassado.webp" width="780" height="500" loading="lazy" alt="Capô e farol de um carro cinza"></div><div><h3>Amassado</h3><p>Martelinho, quando a pintura ainda está inteira.</p></div></li><li class="sv sv-risco"><div class="rv" data-cor="bebe"><img src="img/servico-risco.webp" width="680" height="450" loading="lazy" alt="Porta de um carro azul-bebê"></div><div><h3>Risco</h3><p>Polimento se for raso, retoque se chegou na cor.</p></div></li></ul>
+</section>
+
+<section class="etapas" id="etapas" aria-labelledby="t6">
+ <h2 id="t6">Quatro camadas até a chave na mão</h2>
+ <ol>
+  <li class="e1"><h3><span>1</span>Foto</h3><p>Você manda as fotos e conta o que aconteceu. A resposta vem com uma faixa de preço.</p><p class="cam" aria-hidden="true">Lataria</p></li>
+  <li class="e2"><h3><span>2</span>Orçamento</h3><p>Com o carro na oficina, o valor e o prazo saem por escrito. Só começa se você aprovar.</p><p class="cam" aria-hidden="true">Primer</p></li>
+  <li class="e3"><h3><span>3</span>Conserto</h3><p>Peça no lugar, vão conferido, tinta testada. Você recebe foto de cada etapa.</p><p class="cam" aria-hidden="true">Cor</p></li>
+  <li class="e4"><h3><span>4</span>Conferência</h3><p>O carro vai para a luz do dia e você olha peça por peça antes de levar.</p><p class="cam" aria-hidden="true">Verniz</p></li>
+ </ol>
+</section>
+
+<section class="comb" id="combinado" aria-labelledby="t7">
+ <div class="rv" data-cor="grafite"><img src="img/oficina-maos.webp" width="1500" height="1006" loading="lazy" alt="Mãos trabalhando no detalhe entre o farol e o para-choque de um carro cinza"></div>
+ <div class="tx"><h2 id="t7">Combinado antes da primeira lixa</h2>
+  <ul><li>Orçamento aberto, peça por peça.</li><li>Recuperar a peça original vem antes de trocar.</li><li>Surgiu dano escondido? O serviço para até você decidir.</li><li>Garantia do serviço descrita no papel.</li></ul>
+  <a class="bt claro" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="combinado">Agendar avaliação<span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+</section>
+
+<section class="duv" id="duvidas" aria-labelledby="t8">
+ <h2 id="t8">Antes de mandar a foto</h2>
+ <div>
+  <details open><summary>Com o código da tinta a cor já sai igual?</summary><p>Nem sempre. Sol e tempo mudam a pintura, então o código é o ponto de partida. A fórmula é ajustada no olho e na chapa de teste. Em cores metálicas, a tinta nova pode avançar sobre a peça vizinha para a passagem não aparecer.</p></details>
+  <details><summary>Posso escolher a oficina se tenho seguro?</summary><p>Em geral, sim, mas as condições e a franquia estão na sua apólice. Confirme com a seguradora e mande o número do sinistro para a gente preparar a documentação.</p></details>
+  <details><summary>Dá para saber o preço só pela foto?</summary><p>Dá para ter uma faixa. O valor fechado depende de ver o carro, porque um amassado pode esconder dano atrás da peça.</p></details>
+  <details><summary>Quanto tempo fico sem o carro?</summary><p>Depende do dano e da chegada de peças. O prazo vem por escrito no orçamento e, se algo mudar, você é avisado na hora.</p></details>
+ </div>
+</section>
+
+<section class="final" id="contato" aria-labelledby="t9">
+ <div class="tx"><h2 id="t9">Qual é a cor do seu?</h2><p>Puxe a amostra mais parecida e mande a foto. A cor exata a gente acha.</p><a class="bt" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="final" id="final-wa">Mandar foto do carro<span class="sr"> (abre o WhatsApp em nova aba)</span></a></div>
+ <div class="leque" role="group" aria-label="Cor do seu carro"><button type="button" data-cor="branco" data-minha="branco" aria-pressed="false" style="--i:0"><span>Branco</span></button><button type="button" data-cor="grafite" data-minha="grafite" aria-pressed="false" style="--i:1"><span>Grafite</span></button><button type="button" data-cor="azul" data-minha="azul" aria-pressed="false" style="--i:2"><span>Azul</span></button><button type="button" data-cor="laranja" data-minha="laranja" aria-pressed="false" style="--i:3"><span>Laranja</span></button><button type="button" data-cor="bebe" data-minha="azul-bebê" aria-pressed="false" style="--i:4"><span>Azul-bebê</span></button><button type="button" data-cor="vermelho" data-minha="vermelho" aria-pressed="false" style="--i:5"><span>Vermelho</span></button><button type="button" data-cor="petroleo" data-minha="petróleo" aria-pressed="false" style="--i:6"><span>Petróleo</span></button></div>
+</section>
+</main>
+<footer><span>Matiz Funilaria e Pintura</span><span>Projeto conceitual criado pela Nex. Matiz Funilaria e Pintura é uma marca fictícia.</span></footer>
+<a class="zap" href="https://wa.me/5561984505016?text=Ol%C3%A1%2C%20Nex%21%20Vi%20o%20site%20conceito%20Matiz%20Funilaria%20e%20Pintura%20e%20quero%20um%20site%20assim%20para%20o%20meu%20neg%C3%B3cio." target="_blank" rel="noopener" data-nex-label="fixo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3.5 20.5l1.3-4.4A8.600 8.600 0 1 1 8 19.300z"/><path d="M9 8.200c-.6 3 3.400 7 6.600 6.600l.6-1.700-2-1.100-1 .9c-1-.4-1.900-1.300-2.300-2.300l.9-1-1-2z" fill="currentColor" stroke="none"/></svg><span class="sr">Mandar foto do carro</span><span class="sr"> (abre o WhatsApp em nova aba)</span></a>
+<div class="varre fixa" aria-hidden="true"><i></i><i></i><i></i></div>
+<script>
+(()=>{
+const R=document.documentElement,$=(s,e=document)=>e.querySelector(s),$$=(s,e=document)=>[...e.querySelectorAll(s)];
+const calmo=matchMedia('(prefers-reduced-motion:reduce)'),lim=(v,a,b)=>Math.min(b,Math.max(a,v));
+const BASE='Olá, Nex! Vi o site conceito Matiz Funilaria e Pintura e quero um site assim para o meu negócio.';
+const zap=(a,t)=>{a.href='https://wa.me/5561984505016?text='+encodeURIComponent(BASE+(t?' No meu site, o pedido do cliente chegaria assim: “'+t+'”':''))};
+const mede=o=>window.NexMetrics&&NexMetrics.track('simulador_uso',o);
+const hex={azul:'#1F4BD8',laranja:'#F08A1D',bebe:'#8CC7E8',vermelho:'#C8102E',petroleo:'#14545E'},nomes=Object.keys(hex);
+const nome={azul:'azul',laranja:'laranja',bebe:'azul-bebê',vermelho:'vermelho',petroleo:'azul-petróleo'};
+
+/* selo e menu */
+$('#concept button').onclick=()=>{$('#concept').hidden=true;$('.logo').focus({preventScroll:true})};
+const menu=$('#menu'),abre=$('.abre'),mob=matchMedia('(max-width:820px)'),resto=[$('main'),$('footer')];
+const abrir=v=>{abre.setAttribute('aria-expanded',v);abre.setAttribute('aria-label',v?'Fechar menu':'Abrir menu');menu.classList.toggle('aberto',v);menu.inert=mob.matches&&!v;resto.forEach(e=>e.inert=v);document.body.style.overflowY=v?'hidden':''};
+abrir(false);mob.addEventListener('change',()=>abrir(false));
+abre.onclick=()=>{const v=abre.getAttribute('aria-expanded')!=='true';if(v&&scrollY<32)scrollTo({top:$('#concept').offsetHeight,behavior:'instant'});abrir(v)};
+menu.addEventListener('click',e=>e.target.closest('a')&&abrir(false));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('aberto')){abrir(false);abre.focus()}});
+
+/* troca de cor: as faixas varrem a tela e o tema muda por baixo */
+let atual='azul',rodando=false,fila=null;const ouv=[];
+const carrega=k=>Promise.all($$('[data-cena='+k+'] img').map(i=>{if(i.dataset.src){i.src=i.dataset.src;delete i.dataset.src}return i.decode().catch(()=>{})}));
+addEventListener('load',()=>setTimeout(()=>nomes.forEach(carrega),1200));
+function aplica(k){atual=k;R.dataset.cor=k;$('meta[name=theme-color]').content=hex[k];
+ $$('.cena').forEach(c=>{const o=c.dataset.cena===k;c.classList.toggle('on',o);o?c.removeAttribute('aria-hidden'):c.setAttribute('aria-hidden','true')});
+ $$('[data-troca]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.troca===k));$('.cenas').classList.add('trocou');ouv.forEach(f=>f(k))}
+async function troca(k){
+ if(rodando){fila=k;return}if(k===atual)return;rodando=true;
+ const pronto=Promise.race([carrega(k),new Promise(r=>setTimeout(r,1500))]);
+ if(calmo.matches){await pronto;aplica(k)}
+ else{const v=$('.varre.fixa'),f=[...v.children],o=nomes.filter(n=>n!==k&&n!==atual),n=nomes.indexOf(k);
+  [o[n%o.length],o[(n+1)%o.length],k].forEach((c,i)=>f[i].style.background=hex[c]);v.style.visibility='visible';
+  const op={duration:520,easing:'cubic-bezier(.7,0,.2,1)',fill:'both'};
+  await Promise.all([pronto,...f.map((e,i)=>e.animate([{transform:'translateX(-101%)'},{transform:'none'}],{...op,delay:i*95}).finished)]);
+  aplica(k);
+  await Promise.all(f.map((e,i)=>e.animate([{transform:'none'},{transform:'translateX(101%)'}],{...op,duration:640,delay:(2-i)*95}).finished));
+  f.forEach(e=>e.getAnimations().forEach(a=>a.cancel()));v.style.visibility='hidden'}
+ rodando=false;if(fila){const q=fila;fila=null;troca(q)}}
+$$('[data-troca]').forEach(b=>b.onclick=()=>{troca(b.dataset.troca);mede({ferramenta:'amostra_hero',cor:b.dataset.troca})});
+
+/* Aproxime até sumir */
+const P=$('#painel'),cv=$('canvas',P),cx=cv.getContext('2d'),am=$('.amostra'),tom=$('#tom'),cla=$('#cla'),fala=$('#fala');
+/* c: cor da porta em HSL; t, l: posição certa dos controles; s: posição inicial; n: para onde o tom puxa */
+const alvo={azul:{c:[227,75,49],t:58,l:40,s:[90,86],n:['verde','roxo']},laranja:{c:[31,88,53],t:46,l:56,s:[10,20],n:['vermelho','amarelo']},bebe:{c:[201,64,71],t:40,l:52,s:[82,14],n:['verde','roxo']},vermelho:{c:[351,82,42],t:60,l:44,s:[94,80],n:['rosa','laranja']},petroleo:{c:[188,62,29],t:52,l:38,s:[12,78],n:['verde','azul']}};
+let W=0,H=0,S=0,luz,fl1,fl2,px=0,py=0,gx=.35,gy=.3,A=alvo.azul,ganhou=false,brilho=-1,marca=0,pede=0,espera,avisa,vez=0;
+const cor=(t,l)=>`hsl(${A.c[0]+(t-A.t)*.5} ${A.c[1]}% ${A.c[2]+(l-A.l)*.36}%)`;
+const tela=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return c};
+function monta(){
+ const d=Math.min(2,devicePixelRatio||1);W=P.clientWidth;H=P.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ S=Math.round(Math.min(H*.46,W*.4));am.style.width=S+'px';am.style.height=S+'px';
+ luz=tela(W*d,H*d);const g=luz.getContext('2d');g.scale(d,d);
+ /* volume da chapa: um perfil vertical de luz, curvado ao longo da porta */
+ const tira=tela(4,600),t=tira.getContext('2d'),q=t.createLinearGradient(0,0,0,600);
+ [[0,255,.05],[.1,255,.5],[.15,255,.2],[.24,255,.06],[.318,255,.1],[.33,255,.62],[.34,0,.34],[.41,0,.2],[.52,0,.02],[.53,255,.02],[.6,255,.17],[.66,255,.2],[.74,255,.03],[.75,0,.03],[.84,0,.16],[.92,0,.36],[1,0,.62]].forEach(([p,c,a])=>q.addColorStop(p,`rgba(${c},${c},${c},${a})`));
+ t.fillStyle=q;t.fillRect(0,0,4,600);
+ const curva=x=>H*(.045*Math.cos(x/W*2.6+.3));
+ for(let x=0;x<W*d;x++)g.drawImage(tira,1,0,1,600,x/d,curva(x/d)-H*.06,1/d,H*1.1);
+ /* reflexo do horizonte */
+ for(let k=0;k<9;k++){g.beginPath();g.moveTo(0,H);for(let x=0;x<=W+8;x+=8){const s=x/H;g.lineTo(x,H*.71+k*2.4+curva(x)+Math.sin(s*2.1)*7+Math.sin(s*5.3+1)*4+Math.sin(s*13)*1.5)}g.lineTo(W,H);g.fillStyle='rgba(0,0,0,.026)';g.fill()}
+ /* luz de estúdio */
+ const mancha=(x,y,rx,ry,a)=>{g.save();g.translate(x,y);g.scale(rx,ry);const r=g.createRadialGradient(0,0,0,0,0,1);r.addColorStop(0,`rgba(255,255,255,${a})`);r.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=r;g.fillRect(-1,-1,2,2);g.restore()};
+ mancha(W*.3,H*.2,W*.34,H*.09,.5);mancha(W*.62,H*.6,W*.4,H*.13,.2);
+ /* vidro e friso */
+ g.beginPath();g.moveTo(-9,-9);for(let x=0;x<=W+8;x+=8)g.lineTo(x,H*.052+curva(x));g.lineTo(W+9,-9);g.closePath();g.fillStyle='#0c0e10';g.fill();g.lineWidth=3;g.strokeStyle='rgba(255,255,255,.75)';g.stroke();
+ /* vãos da porta */
+ const vao=(x,dx)=>{const l=o=>{g.beginPath();g.moveTo(x+o,H*.055+curva(x));g.bezierCurveTo(x+dx*.2+o,H*.35,x+dx*.5+o,H*.6,x+dx+o,H*1.02);g.stroke()};g.lineWidth=4;g.strokeStyle='rgba(0,0,0,.78)';l(0);g.lineWidth=1.5;g.strokeStyle='rgba(255,255,255,.5)';l(3)};
+ const largo=W>700;if(largo)vao(W*.13,H*.1);vao(W*(largo?.74:.83),-H*.07);
+ /* maçaneta */
+ const mx=W*(largo?.655:.64),my=H*.425+curva(W*.6),mw=H*(largo?.25:.2),mh=H*.05;
+ let e=g.createRadialGradient(0,0,0,0,0,1);e.addColorStop(0,'rgba(0,0,0,.6)');e.addColorStop(.75,'rgba(0,0,0,.3)');e.addColorStop(1,'rgba(0,0,0,0)');g.save();g.translate(mx,my+mh*.2);g.scale(mw*.42,mh*1.5);g.fillStyle=e;g.fillRect(-1,-1,2,2);g.restore();
+ g.save();g.shadowColor='rgba(0,0,0,.55)';g.shadowBlur=10*d;g.shadowOffsetY=6*d;e=g.createLinearGradient(0,my-mh,0,my+mh*.5);e.addColorStop(0,'#fafbfb');e.addColorStop(.35,'#b7bdc1');e.addColorStop(.6,'#6b7278');e.addColorStop(1,'#d3d7d9');g.fillStyle=e;g.beginPath();g.roundRect?g.roundRect(mx-mw/2,my-mh*.6,mw,mh,mh/2):g.rect(mx-mw/2,my-mh*.6,mw,mh);g.fill();g.restore();
+ /* caixa de roda */
+ if(largo){const rx=W*.9,ry=H*1.1+8,r=H*.47,arco=(q,f)=>{g.beginPath();g.arc(rx,ry,q,0,7);g.fillStyle=f;g.fill()};arco(r+9,'rgba(255,255,255,.34)');arco(r+4,'#08090a');arco(r*.9,'#191b1d');arco(r*.64,'#8d9499');arco(r*.6,'#22262a');g.strokeStyle='#a9b0b5';g.lineWidth=H*.032;for(let k=0;k<10;k++){const a=k*Math.PI/5+.16;g.beginPath();g.moveTo(rx,ry);g.lineTo(rx+Math.cos(a)*r*.62,ry+Math.sin(a)*r*.62);g.stroke()}}
+ /* flocos metálicos */
+ const flocos=n=>{const c=tela(W+40,H+40),f=c.getContext('2d');for(let i=0;i<n;i++){f.fillStyle=`rgba(255,255,255,${(Math.random()**3*.9+.06).toFixed(2)})`;const s=Math.random()<.06?1.7:1;f.fillRect(Math.random()*c.width,Math.random()*c.height,s,s)}return c};
+ fl1=flocos(W*H/34);fl2=flocos(W*H/70);
+ if(!px||px+S>W||py+S>H){px=W*(largo?.36:.12);py=H*.3}
+ poe();
+}
+function poe(){px=lim(px,8,W-S-8);py=lim(py,H*.12,H-S-8);am.style.transform=`translate(${px}px,${py}px)`;desenha()}
+function desenha(){if(!pede)pede=requestAnimationFrame(pinta)}
+function pinta(){pede=0;if(!luz)return;
+ const t=+tom.value,l=+cla.value,dist=Math.hypot(t-A.t,l-A.l),k=lim(dist/16,0,1),z=cv.width/W;
+ cx.fillStyle=cor(A.t,A.l);cx.fillRect(0,0,W,H);
+ if(dist>.01){cx.save();cx.shadowColor=`rgba(0,0,0,${.6*k})`;cx.shadowBlur=26*k*z;cx.shadowOffsetY=9*k*z;cx.fillStyle=cor(t,l);cx.fillRect(px,py,S,S);cx.restore()}
+ cx.globalAlpha=.4;cx.drawImage(fl1,-20,-20);cx.globalAlpha=.5;cx.drawImage(fl2,-20+(gx-.5)*18,-20+(gy-.5)*12);cx.globalAlpha=1;
+ cx.drawImage(luz,0,0,W,H);
+ const r=cx.createRadialGradient(gx*W,gy*H,0,gx*W,gy*H,H*.7);r.addColorStop(0,'rgba(255,255,255,.2)');r.addColorStop(1,'rgba(255,255,255,0)');cx.fillStyle=r;cx.fillRect(0,0,W,H);
+ if(k>.02){cx.strokeStyle=`rgba(255,255,255,${.75*k})`;cx.lineWidth=1.5;cx.strokeRect(px,py,S,S)}
+ if(marca>0){cx.strokeStyle=`rgba(255,255,255,${marca})`;cx.lineWidth=2;cx.setLineDash([7,7]);cx.strokeRect(px,py,S,S);cx.setLineDash([])}
+ if(brilho>=0){const x=-W*.3+brilho*W*1.6,b=cx.createLinearGradient(x,0,x+W*.28,H*.25);b.addColorStop(0,'rgba(255,255,255,0)');b.addColorStop(.5,'rgba(255,255,255,.62)');b.addColorStop(1,'rgba(255,255,255,0)');cx.fillStyle=b;cx.fillRect(0,0,W,H)}
+}
+const anima=(ms,f)=>new Promise(ok=>{if(calmo.matches){f(1);return ok()}const a=performance.now();(function q(n){const p=lim((n-a)/ms,0,1);f(p);p<1?requestAnimationFrame(q):ok()})(a)});
+const passo=s=>{tom.step=cla.step=s};
+function texto(){const dt=tom.value-A.t,dl=cla.value-A.l,a=[];if(Math.abs(dl)>5)a.push(Math.abs(dl)<14?(dl>0?'um pouco clara':'um pouco escura'):(dl>0?'clara demais':'escura demais'));if(Math.abs(dt)>5)a.push((Math.abs(dt)<14?'puxando de leve para o ':'puxando para o ')+A.n[dt>0?1:0]);const s=a.join(' e ')||'quase lá';return s[0].toUpperCase()+s.slice(1)+'.'}
+function valores(){const dt=tom.value-A.t,dl=cla.value-A.l;tom.setAttribute('aria-valuetext',Math.abs(dt)<=5?'no tom certo':'puxando para o '+A.n[dt>0?1:0]);cla.setAttribute('aria-valuetext',Math.abs(dl)<=5?'na claridade certa':dl>0?'clara demais':'escura demais')}
+function fases(v){ganhou=v;P.classList.toggle('ganhou',v);$('#auto').hidden=v;$('#cor-wa').hidden=$('#outra').hidden=!v}
+async function acerta(modo){if(ganhou)return;ganhou=true;const id=++vez,foco=document.activeElement===$('#auto'),a=+tom.value,b=+cla.value;clearTimeout(espera);clearTimeout(avisa);P.classList.add('mexeu');
+ passo('any');await anima(modo==='auto'?1300:260,p=>{if(id!==vez)return;const e=1-(1-p)**3;tom.value=a+(A.t-a)*e;cla.value=b+(A.l-b)*e;desenha()});if(id!==vez)return;passo(1);tom.value=A.t;cla.value=A.l;valores();
+ fases(true);if(foco)$('#cor-wa').focus({preventScroll:true});
+ fala.textContent='É isso que a gente faz em cada peça.';zap($('#cor-wa'),'Oi, Matiz! Meu carro é '+nome[atual]+' e quero pintar uma peça sem a emenda aparecer. Posso mandar as fotos?');mede({ferramenta:'acertar_cor',cor:atual,modo});
+ if(!calmo.matches){await anima(1500,p=>{if(id!==vez)return;brilho=p;marca=Math.sin(p*Math.PI)*.9;desenha()});if(id===vez){brilho=-1;marca=0;desenha()}}}
+function mexe(){if(ganhou){tom.value=A.t;cla.value=A.l;return}P.classList.add('mexeu');desenha();valores();clearTimeout(espera);clearTimeout(avisa);
+ if(Math.abs(tom.value-A.t)<=5&&Math.abs(cla.value-A.l)<=5)espera=setTimeout(()=>acerta('manual'),170);else avisa=setTimeout(()=>fala.textContent=texto(),140)}
+function novo(k){vez++;A=alvo[k];clearTimeout(espera);clearTimeout(avisa);passo(1);tom.value=A.s[0];cla.value=A.s[1];brilho=-1;marca=0;fases(false);P.classList.remove('mexeu');fala.textContent=texto();valores();
+ $('#t-a').textContent='mais '+A.n[0];$('#t-b').textContent='mais '+A.n[1];const f=g=>'linear-gradient(90deg,'+[0,25,50,75,100].map(g).join(',')+')';tom.style.setProperty('--trilho',f(v=>cor(v,A.l)));cla.style.setProperty('--trilho',f(v=>cor(A.t,v)));desenha()}
+tom.oninput=cla.oninput=mexe;$('#auto').onclick=()=>acerta('auto');
+$('#outra').onclick=()=>{troca(nomes[(nomes.indexOf(atual)+1)%nomes.length]);tom.focus({preventScroll:true})};
+ouv.push(novo);novo('azul');monta();new ResizeObserver(()=>{if(P.clientWidth!==W||P.clientHeight!==H)monta()}).observe(P);
+let pega=null;am.onpointerdown=e=>{pega=[e.clientX-px,e.clientY-py];am.setPointerCapture(e.pointerId);P.classList.add('mexeu')};
+am.onpointermove=e=>{if(pega){px=e.clientX-pega[0];py=e.clientY-pega[1];poe()}};am.onpointerup=am.onpointercancel=()=>pega=null;
+am.onkeydown=e=>{const m={ArrowLeft:[-16,0],ArrowRight:[16,0],ArrowUp:[0,-16],ArrowDown:[0,16]}[e.key];if(m){e.preventDefault();px+=m[0];py+=m[1];P.classList.add('mexeu');poe()}};
+P.addEventListener('pointermove',e=>{const r=P.getBoundingClientRect();gx=(e.clientX-r.left)/W;gy=(e.clientY-r.top)/H;desenha()},{passive:true});
+
+/* Mostre o estrago */
+const danos=new Map(),diz=$('#diz'),junta=a=>a.length<2?a.join(''):a.slice(0,-1).join(', ')+' e '+a[a.length-1];
+function resumo(){const g={};danos.forEach((d,p)=>(g[d]=g[d]||[]).push(p.dataset.prep+' '+p.dataset.nome));
+ const f=junta(['risco','amassado','batida'].filter(d=>g[d]).map(d=>d+' '+junta(g[d])));
+ diz.textContent=f?f[0].toUpperCase()+f.slice(1)+'.':'Nenhuma peça marcada ainda.';zap($('#estrago-wa'),f&&'Oi, Matiz! Meu carro está com '+f+'. Vou mandar três fotos: de longe, de perto e de lado.')}
+const marcaP=p=>{const d=$('[name=dano]:checked').value;if(danos.get(p)===d){danos.delete(p);delete p.dataset.dano}else{danos.set(p,d);p.dataset.dano=d;mede({ferramenta:'estrago',peca:p.dataset.peca,dano:d})}
+ const n=danos.get(p);p.setAttribute('aria-pressed',!!n);p.setAttribute('aria-label',p.dataset.nome+(n?', '+n:''));resumo()};
+$$('.peca').forEach(p=>{p.addEventListener('click',()=>marcaP(p));p.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();marcaP(p)}})});
+
+/* leque final */
+const fin=$('.final');$$('[data-minha]').forEach(b=>b.onclick=()=>{fin.dataset.cor=b.dataset.cor;$$('[data-minha]').forEach(x=>x.setAttribute('aria-pressed',x===b));zap($('#final-wa'),'Oi, Matiz! Meu carro é '+b.dataset.minha+'. Quero mandar a foto do estrago.');mede({ferramenta:'leque',cor:b.dataset.cor})});
+
+/* rolagem */
+const barra=$('.topo'),med=$$('.medo li'),leq=$('.leque');let uy=scrollY,tic=0;
+function rola(){tic=0;const y=scrollY,h=innerHeight;if(Math.abs(y-uy)>6){barra.classList.toggle('some',y>uy&&y>h*.5);uy=y}
+ if(calmo.matches)return;
+ med.forEach(e=>{const r=e.getBoundingClientRect();if(r.top<h*1.2&&r.bottom>-50)e.style.setProperty('--p',lim((h*1.02-r.top)/(h*.34),0,1).toFixed(3))});
+ const r=leq.getBoundingClientRect();if(r.top<h*1.2)leq.style.setProperty('--ab',(2+(mob.matches?8.5:10.5)*lim((h-r.top)/(r.height*.85),0,1)).toFixed(2))}
+const ped=()=>{if(!tic)tic=requestAnimationFrame(rola)};addEventListener('scroll',ped,{passive:true});addEventListener('resize',ped);rola();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.25});$$('.rv').forEach(e=>io.observe(e));
+const vis=new Set(),z=$('.zap'),iz=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?vis.add(e.target):vis.delete(e.target));z.classList.toggle('on',!vis.size)});$$('.hero,#cor,#estrago,.comb .tx,.final,footer').forEach(e=>iz.observe(e));
+})();
+</script>
+<script>window.NEX_METRICS={site:'matiz-funilaria',gtm:'',ga4:'',metaPixel:'',links:[]};</script><script src="nex-metrics.js" data-nex-metrics defer></script>
+</body>
+</html>
